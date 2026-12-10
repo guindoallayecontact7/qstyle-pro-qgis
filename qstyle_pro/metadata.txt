@@ -1,0 +1,21 @@
+[general]
+name=QStyle Pro
+qgisMinimumVersion=3.34
+qgisMaximumVersion=4.99
+supportsQt6=True
+description=Make QGIS yours in one minute: light, dark or automatic themes, job-based workspaces, custom toolbars, shortcuts, a command palette and shareable profiles. English and French.
+about=QStyle Pro turns QGIS into a workspace shaped around your job. A one-screen welcome assistant asks three questions (appearance, job, size) and sets everything up. The Theme button switches light and dark in one click, or follows the Windows light/dark mode automatically. It includes seven themes (professional light and dark, midnight blue, graphite, high contrast, Sahel sand, forest) plus your own, made with a colour editor and live preview; an interface designer to show or hide menus, panels and toolbars; nine ready-made workspaces (cartography, remote sensing, spatial analysis, geomarketing, cadastre, hydrology, data management, Python development, field data collection); custom toolbars built by drag and drop from QGIS, plugin and Processing commands, with groups and your own icons; personal keyboard shortcuts; a command palette (Ctrl+Shift+P) with favourites and history; typography and density settings; branding (logo, badge, title, status bar); a startup dashboard; and profiles with backups. Themes and workspaces can be shared as a one-line code you paste in an email, a forum or a chat. Every change can be undone and compared with stock QGIS, and stock QGIS is always one click away. The plugin never touches projects, layers, data or map styles, works offline and sends nothing anywhere; disabling it restores the original interface. The interface is available in English and French and follows the QGIS language.
+version=1.0.0
+author=Allaye GUINDO
+email=guindo.allaye.contact@gmail.com
+homepage=https://plugins.qgis.org/plugins/qstyle_pro/
+repository=https://github.com/guindoallayecontact7/qstyle-pro-qgis
+tracker=https://github.com/guindoallayecontact7/qstyle-pro-qgis/issues
+changelog=1.0.0: first stable version. English interface (follows the QGIS language, French still available). One-screen welcome assistant. Theme button with one-click light/dark switch and an automatic mode that follows Windows. Share codes for themes and workspaces. Visible checkboxes and radio buttons in dark themes. Status bar fields no longer clip their first character.
+    0.1.0: first version (themes, interface designer, workspaces, toolbars, shortcuts, command centre, branding, typography, startup dashboard, profiles)
+tags=theme,dark mode,interface,ui,workspace,toolbar,shortcut,customisation,productivity,ergonomics,qss,look and feel
+category=Plugins
+icon=resources/icons/logo.svg
+experimental=False
+deprecated=False
+hasProcessingProvider=no

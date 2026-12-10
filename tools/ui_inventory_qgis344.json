@@ -1,0 +1,260 @@
+{
+ "docks": [
+  [
+   "undo/redo dock",
+   "Annuler/Refaire"
+  ],
+  [
+   "AdvancedDigitizingTools",
+   "Numérisation avancée"
+  ],
+  [
+   "StatisticalSummaryDockWidget",
+   "Statistiques"
+  ],
+  [
+   "BookmarksDockWidget",
+   "Gestionnaire de signets spatiaux"
+  ],
+  [
+   "VertexEditor",
+   "Éditeur de sommet"
+  ],
+  [
+   "Layers",
+   "Couches"
+  ],
+  [
+   "LayerOrder",
+   "Ordre des couches"
+  ],
+  [
+   "Overview",
+   "Vue d'ensemble"
+  ],
+  [
+   "QgsGeometryValidationDockBase",
+   "Validation de la géométrie"
+  ],
+  [
+   "LayerStyling",
+   "Style de Couche"
+  ],
+  [
+   "DevTools",
+   "Outils de débogage/développement"
+  ],
+  [
+   "Browser",
+   "Explorateur"
+  ],
+  [
+   "Temporal Controller",
+   "Contrôleur temporel"
+  ],
+  [
+   "Browser2",
+   "Explorateur (2)"
+  ],
+  [
+   "GPSInformation",
+   "Information GPS"
+  ],
+  [
+   "MessageLog",
+   "Journal des messages"
+  ],
+  [
+   "theTileScaleDock",
+   "Échelles de tuiles"
+  ]
+ ],
+ "toolbars": [
+  [
+   "mFileToolBar",
+   "Projet",
+   true
+  ],
+  [
+   "mLayerToolBar",
+   "Gestion des couches",
+   false
+  ],
+  [
+   "mDigitizeToolBar",
+   "Numérisation",
+   true
+  ],
+  [
+   "mAdvancedDigitizeToolBar",
+   "Numérisation avancée",
+   false
+  ],
+  [
+   "mMapNavToolBar",
+   "Navigation cartographique",
+   true
+  ],
+  [
+   "mAttributesToolBar",
+   "Attributs",
+   true
+  ],
+  [
+   "mPluginToolBar",
+   "Extensions",
+   true
+  ],
+  [
+   "mHelpToolBar",
+   "Aide",
+   true
+  ],
+  [
+   "mRasterToolBar",
+   "Raster",
+   false
+  ],
+  [
+   "mLabelToolBar",
+   "Étiquettes",
+   true
+  ],
+  [
+   "mVectorToolBar",
+   "Vecteur",
+   true
+  ],
+  [
+   "mDatabaseToolBar",
+   "Base de données",
+   false
+  ],
+  [
+   "mWebToolBar",
+   "Internet",
+   true
+  ],
+  [
+   "mSnappingToolBar",
+   "Accrochage",
+   false
+  ],
+  [
+   "mDataSourceManagerToolBar",
+   "Gestion des sources de données",
+   true
+  ],
+  [
+   "mShapeDigitizeToolBar",
+   "Numérisation de formes",
+   false
+  ],
+  [
+   "mSelectionToolBar",
+   "Sélection",
+   true
+  ],
+  [
+   "mMeshToolBar",
+   "Numérisation de maillage",
+   false
+  ],
+  [
+   "mAnnotationsToolBar",
+   "Barre d'outils Annotations",
+   false
+  ],
+  [
+   "mToolbar",
+   "",
+   false
+  ],
+  [
+   "mBookmarkToolbar",
+   "",
+   false
+  ],
+  [
+   "",
+   "",
+   true
+  ],
+  [
+   "mToolbar",
+   "",
+   false
+  ],
+  [
+   "mToolbar",
+   "",
+   false
+  ],
+  [
+   "mToolbar",
+   "",
+   false
+  ],
+  [
+   "mBrowserToolbar",
+   "",
+   true
+  ],
+  [
+   "mBrowserToolbar",
+   "",
+   false
+  ],
+  [
+   "mGpsToolBar",
+   "GPS",
+   false
+  ]
+ ],
+ "menus": [
+  [
+   "mProjectMenu",
+   "Pro&jet"
+  ],
+  [
+   "mEditMenu",
+   "&Éditer"
+  ],
+  [
+   "mViewMenu",
+   "V&ue"
+  ],
+  [
+   "mLayerMenu",
+   "&Couche"
+  ],
+  [
+   "mSettingsMenu",
+   "&Préférences"
+  ],
+  [
+   "mPluginMenu",
+   "E&xtensions"
+  ],
+  [
+   "mVectorMenu",
+   "&Vecteur"
+  ],
+  [
+   "mRasterMenu",
+   "&Raster"
+  ],
+  [
+   "mDatabaseMenu",
+   "Base de &données"
+  ],
+  [
+   "mMeshMenu",
+   "&Maillage"
+  ],
+  [
+   "mHelpMenu",
+   "&Aide"
+  ]
+ ]
+}

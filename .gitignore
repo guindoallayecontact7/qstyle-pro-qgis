@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.test_profiles/
+tests/out/
+tests/out_*/
+dist/
+anciennes_versions/
